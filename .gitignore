@@ -1,0 +1,19 @@
+# Dependencies & builds
+node_modules/
+dist/
+dist-ssr/
+
+# Local & env files
+*.local
+*.log
+.env*
+*.~tmp
+
+# OS & editors
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary 3D reference images
+ref/
+refs/
