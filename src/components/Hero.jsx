@@ -28,6 +28,14 @@ export default function Hero() {
           <div className="hero-stagger mt-8 flex flex-wrap items-center gap-4">
             <a
               href="#download"
+              onClick={(e) => {
+                const el = document.getElementById('download');
+                if (el) {
+                  e.preventDefault();
+                  el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                  window.history.replaceState(null, '', '#download');
+                }
+              }}
               className="group inline-flex items-center gap-2.5 rounded-full bg-[#0A0A0A] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#DC2626]"
             >
               <ArrowDownToLine className="h-4 w-4 transition-transform group-hover:translate-y-0.5" />
